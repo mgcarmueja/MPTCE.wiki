@@ -1,0 +1,1 @@
+The design of MPTCE allows to easily add new functionality without need of changing the existing code.
